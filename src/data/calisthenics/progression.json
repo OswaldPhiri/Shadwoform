@@ -1,0 +1,55 @@
+{
+  "id": "pushup-progression",
+  "title": "Pushup Mastery",
+  "difficulty": "Beginner to Advanced",
+  "modules": [
+    {
+      "slug": "wall-pushups",
+      "title": "Wall Pushups",
+      "level": 1,
+      "reps": "3 sets of 20",
+      "steps": [
+        "Stand an arm's length from the wall.",
+        "Place hands flat on the wall at chest height.",
+        "Lower your body until your nose almost touches the wall.",
+        "Push back to the starting position."
+      ],
+      "mistakes": [
+        "Flaring elbows too wide.",
+        "Bending at the hips instead of keeping the body straight."
+      ]
+    },
+    {
+      "slug": "incline-pushups",
+      "title": "Incline Pushups",
+      "level": 2,
+      "reps": "3 sets of 15",
+      "steps": [
+        "Place hands on an elevated surface (bench, chair).",
+        "Keep your core tight and body straight.",
+        "Lower your chest to the edge of the surface.",
+        "Push back up forcefully."
+      ],
+      "mistakes": [
+        "Sagging lower back.",
+        "Looking down at the feet instead of forward."
+      ]
+    },
+    {
+      "slug": "standard-pushups",
+      "title": "Standard Pushups",
+      "level": 3,
+      "reps": "3 sets of 15",
+      "steps": [
+        "Start in a high plank position.",
+        "Lower your body until your chest is just above the floor.",
+        "Keep elbows tucked at a 45-degree angle.",
+        "Push back up to full extension."
+      ],
+      "mistakes": [
+        "Half-reps (not going down far enough).",
+        "Elbows flaring out at 90 degrees."
+      ]
+    }
+  ]
+}

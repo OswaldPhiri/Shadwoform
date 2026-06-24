@@ -1,0 +1,56 @@
+{
+  "id": "boxing-basics",
+  "title": "Boxing Fundamentals",
+  "difficulty": "Beginner",
+  "modules": [
+    {
+      "slug": "the-stance",
+      "title": "The Stance",
+      "estimatedMinutes": 10,
+      "steps": [
+        "Keep your feet shoulder-width apart.",
+        "Lead foot points slightly inward.",
+        "Rear foot is raised slightly on the ball.",
+        "Keep your knees slightly bent.",
+        "Tuck your chin down and keep your hands up."
+      ],
+      "mistakes": [
+        "Standing too square to the opponent.",
+        "Feet too close together (poor balance).",
+        "Chin exposed and pointing up."
+      ]
+    },
+    {
+      "slug": "basic-jab",
+      "title": "Basic Jab",
+      "estimatedMinutes": 15,
+      "steps": [
+        "Push off the rear foot.",
+        "Extend the lead arm straight out.",
+        "Rotate the shoulder to protect the chin.",
+        "Snap the punch and retract quickly to the guard."
+      ],
+      "mistakes": [
+        "Dropping the opposite hand.",
+        "Flaring the elbow before extending.",
+        "Overextending past the target and losing balance."
+      ]
+    },
+    {
+      "slug": "cross",
+      "title": "The Cross (Straight Right/Left)",
+      "estimatedMinutes": 15,
+      "steps": [
+        "Pivot your rear foot inward.",
+        "Rotate your hips and shoulders.",
+        "Extend the rear arm fully.",
+        "Keep the lead hand glued to your chin."
+      ],
+      "mistakes": [
+        "Not pivoting the rear foot.",
+        "Throwing the punch with only arm strength.",
+        "Leaning too far forward."
+      ]
+    }
+  ]
+}
